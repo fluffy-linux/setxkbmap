@@ -182,4 +182,4 @@ Use the Wayland Compositor's native XKB configuration method instead.
 .Xr xkeyboard-config 7
 .Sh HISTORY
 .Nm
-first appeared in XFree86 4.3.
+first appeared in XFree86 3.2.
