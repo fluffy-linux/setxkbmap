@@ -25,7 +25,7 @@
 project(
   'setxkbmap',
   'c',
-  version: '1.3.4',
+  version: '1.3.5',
   license: 'HPND',
   license_files: 'COPYING',
   meson_version: '>= 1.1.0',
